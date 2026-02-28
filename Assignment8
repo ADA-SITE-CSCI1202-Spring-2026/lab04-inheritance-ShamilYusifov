@@ -1,0 +1,68 @@
+
+
+    private Class Person(){
+            String firstName;
+            String lastName;
+            String gender;
+            
+
+            public set(String name, String surname, String gender){
+                this.firstName = name;
+                this.lastName = surname;
+                this.gender = gender;
+            }
+                
+
+            }
+
+
+    public Class Teacher extends Person(){
+        String firstName;
+        String lastName;
+        String gender;
+        String department;
+        int courses;
+
+        public set(String name, String surname, String gender,String department, int courses){
+                this.firstName = name;
+                this.lastName = surname;
+                this.gender = gender;
+                this.department = department;
+                this.courses = courses;
+            }
+    }
+
+    public Class Student extends Person(){
+        firstName;
+        lastName;
+        gender;
+        int studentId;
+
+        public set(String name, String surname, String gender, int id){
+                this.firstName = name;
+                this.lastName = surname;
+                this.gender = gender;
+                this.studentId = id;
+            }
+    }
+
+    public Class PhdStudent extends Student(){
+         firstName;
+         lastName;
+         gender;
+         department;
+         courses;
+
+         public set(String name, String surname, String gender,String department, int courses){
+                this.firstName = name;
+                this.lastName = surname;
+                this.gender = gender;
+                this.department = department;
+                this.courses = courses;
+            }
+    }
+
+    
+    public static void main(String[] args){
+
+    }
